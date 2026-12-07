@@ -1,16 +1,19 @@
-using System;
 using UnityEngine;
 
 namespace Core._scripts
 {
     public class Player : MonoBehaviour
     {
-        [SerializeField] private Rigidbody2D physics2D;
+        [Header("Movement")] [SerializeField] private Rigidbody2D physics2D;
         [SerializeField] private float speedDelta;
-        [SerializeField] private float jumpForceDelta;
+        [SerializeField] private float downPull;
+        [Header("Jumping")] [SerializeField] private float jumpForceDelta;
         [SerializeField] private float jumpTimeExtended;
         [SerializeField] private int maxJumpCount;
-        [SerializeField] private Transform feetTransform;
+
+        [Header("Ground Detection")] [SerializeField]
+        private Transform feetTransform;
+
         [SerializeField] private float detectionRadius;
         [SerializeField] private LayerMask detectionLayers;
 
@@ -48,6 +51,7 @@ namespace Core._scripts
             }
             else
             {
+                this.physics2D.linearVelocityY -= (this.fallTime * this.fallTime * this.downPull);
                 this.fallTime += Time.deltaTime;
                 this.isJumping = false;
             }
@@ -56,7 +60,8 @@ namespace Core._scripts
         private void FixedUpdate()
         {
             if (Physics2D.OverlapCircle(this.feetTransform.position, this.detectionRadius, this.detectionLayers) ==
-                null || this.fallTime < .1f) return;
+                null || this.fallTime < .1f)
+                return;
 
             this.jumpsRemaining = this.maxJumpCount;
             this.fallTime = 0;

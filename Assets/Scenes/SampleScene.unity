@@ -716,9 +716,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7100125018443881706, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
       propertyPath: m_Name
       value: Platform (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1256,9 +1264,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7100125018443881706, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
       propertyPath: m_Name
       value: Platform (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2156,9 +2172,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7100125018443881706, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
       propertyPath: m_Name
       value: Platform (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2185,7 +2209,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1771012884}
   - component: {fileID: 1771012885}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Platforms
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2621,9 +2645,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7100125018443881706, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
       propertyPath: m_Name
       value: Platform (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2740,9 +2772,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7100125018443881706, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
       propertyPath: m_Name
       value: Platform
+      objectReference: {fileID: 0}
+    - target: {fileID: 7484397409312875708, guid: d676e96b64f0b4cc08bde4ff9adde354, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2800,10 +2840,6 @@ PrefabInstance:
     - target: {fileID: 8177434288866983260, guid: b4f6f71376ebf46668c9560b242558fe, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 8516641863751714244, guid: b4f6f71376ebf46668c9560b242558fe, type: 3}
-      propertyPath: detectionRadius
-      value: 0.11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

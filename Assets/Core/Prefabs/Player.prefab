@@ -347,11 +347,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Core._scripts.Player
   physics2D: {fileID: 2655616465505634001}
   speedDelta: 5
+  downPull: 3.1
   jumpForceDelta: 6
   jumpTimeExtended: 0.2
   maxJumpCount: 2
   feetTransform: {fileID: 5058333458355331528}
-  detectionRadius: 1
+  detectionRadius: 0.11
   detectionLayers:
     serializedVersion: 2
     m_Bits: 64
