@@ -3276,6 +3276,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3761576958793335421, guid: 0ebf6b35825077d4eac0d22c31bc33d0, type: 3}
+      propertyPath: speedDelta
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 6169705328722475045, guid: 0ebf6b35825077d4eac0d22c31bc33d0, type: 3}
       propertyPath: m_Name
       value: Npc

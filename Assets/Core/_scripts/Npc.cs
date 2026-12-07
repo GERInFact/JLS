@@ -8,6 +8,7 @@ namespace Core._scripts
         [SerializeField] private float speedDelta;
         [SerializeField] private Transform rightDetector;
         [SerializeField] private Transform LeftDetector;
+        [SerializeField] private Transform gfx;
         [SerializeField] private LayerMask detectionLayers;
         
 
@@ -23,9 +24,10 @@ namespace Core._scripts
                     .collider != null)
             {
                 this.movementDirection *= -1;
-                var currentScale = this.transform.localScale;
+                
+                var currentScale = this.gfx.localScale;
                 currentScale.x *= -1;
-                this.transform.localScale = currentScale;
+                this.gfx.localScale = currentScale;
             }
             
             this.physics2D.linearVelocityX = this.speedDelta * this.movementDirection;
