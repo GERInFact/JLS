@@ -7,7 +7,7 @@ namespace Core._scripts
     public class Portal : MonoBehaviour
     {
         [SerializeField] private Portal targetPortal;
-        [SerializeField] private UnityEvent onTeleported;
+        [SerializeField] private UnityEvent onPortalEntered;
         
         private readonly HashSet<Player> players = new();
 
@@ -18,11 +18,11 @@ namespace Core._scripts
 
         private void OnTriggerEnter2D(Collider2D other)
         {
+            this.onPortalEntered?.Invoke();
             var player = other.GetComponentInParent<Player>();
             if (player == null || this.targetPortal == null || this.players.Contains(player)) return;
 
             this.players.Add(player);
-            this.onTeleported?.Invoke();
             player.transform.position = this.targetPortal.transform.position;
         }
     }
