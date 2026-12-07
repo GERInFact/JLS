@@ -1,4 +1,6 @@
+using System;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -25,5 +27,17 @@ namespace Core._scripts
             this.players.Add(player);
             player.transform.position = this.targetPortal.transform.position;
         }
+        
+        # if UNITY_EDITOR
+
+        private void OnDrawGizmos()
+        {
+            if (this.targetPortal == null) return;
+            var selectedColor = Color.yellow;
+            Gizmos.color = this.transform.parent.parent.gameObject == Selection.activeGameObject ? selectedColor : Color.gray;
+            
+            Gizmos.DrawLine(this.transform.position, this.targetPortal.transform.position);
+        }
+#endif
     }
 }
