@@ -15,8 +15,18 @@ namespace Core._scripts
 
         private void FixedUpdate()
         {
-            if (Physics2D.Raycast(this.movementDirection > 0 ? this.rightDetector.position : this.LeftDetector.position, Vector2.down, .5f, this.detectionLayers).collider == null)
+            if (Physics2D.Raycast(this.movementDirection > 0 ? this.rightDetector.position : this.LeftDetector.position,
+                    Vector2.down, .5f, this.detectionLayers).collider == null
+                || Physics2D
+                    .Raycast(this.movementDirection > 0 ? this.rightDetector.position : this.LeftDetector.position,
+                        this.movementDirection > 0 ? Vector2.right : Vector2.left, .1f, this.detectionLayers)
+                    .collider != null)
+            {
                 this.movementDirection *= -1;
+                var currentScale = this.transform.localScale;
+                currentScale.x *= -1;
+                this.transform.localScale = currentScale;
+            }
             
             this.physics2D.linearVelocityX = this.speedDelta * this.movementDirection;
         }
