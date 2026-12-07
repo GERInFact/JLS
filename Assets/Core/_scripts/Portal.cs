@@ -1,31 +1,29 @@
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Core._scripts
 {
     public class Portal : MonoBehaviour
     {
         [SerializeField] private Portal targetPortal;
-        [SerializeField] private int maximumPortalHops;
+        [SerializeField] private UnityEvent onTeleported;
         
-        private int remainingPortalHops;
+        private readonly HashSet<Player> players = new();
 
-        private void Start()
+        public void Unlock()
         {
-            this.remainingPortalHops = this.maximumPortalHops;
+            this.players.Clear();
         }
 
         private void OnTriggerEnter2D(Collider2D other)
         {
             var player = other.GetComponentInParent<Player>();
-            if (player == null || this.targetPortal == null || this.remainingPortalHops <= 0) return;
+            if (player == null || this.targetPortal == null || this.players.Contains(player)) return;
 
-            --this.remainingPortalHops;
+            this.players.Add(player);
+            this.onTeleported?.Invoke();
             player.transform.position = this.targetPortal.transform.position;
-        }
-
-        private void OnTriggerExit2D(Collider2D other)
-        {
-            this.remainingPortalHops = this.maximumPortalHops;
         }
     }
 }
