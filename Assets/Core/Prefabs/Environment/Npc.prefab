@@ -198,6 +198,7 @@ GameObject:
   - component: {fileID: 671866748179395936}
   - component: {fileID: 5958655717068933206}
   - component: {fileID: 2805326794484468010}
+  - component: {fileID: 3761576958793335421}
   m_Layer: 0
   m_Name: Npc
   m_TagString: Untagged
@@ -252,7 +253,7 @@ Rigidbody2D:
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 0a253f69510444ba6981b597674a87c4, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -285,6 +286,25 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3761576958793335421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6169705328722475045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6810db8f416f446cb13fcd6f5d49125, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Core._scripts.Npc
+  physics2D: {fileID: 5958655717068933206}
+  speedDelta: 3
+  rightDetector: {fileID: 2378584585330479584}
+  LeftDetector: {fileID: 9104037650445115014}
+  detectionLayers:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!1 &7970186782501441161
 GameObject:
   m_ObjectHideFlags: 0
